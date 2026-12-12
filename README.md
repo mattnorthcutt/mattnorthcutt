@@ -6,6 +6,8 @@ Full-stack software developer focused on building reliable web applications, RES
 
 Currently seeking opportunities in software development, application support, and IT support.
 
+[View my developer portfolio](https://mattnorthcutt.github.io/my-portfolio/)
+
 ## Technical Skills
 
 | Category | Technologies |
