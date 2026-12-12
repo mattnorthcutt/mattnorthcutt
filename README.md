@@ -34,9 +34,9 @@ A full-stack application for managing vehicle builds, modification parts, and ta
 
 [View Repository](https://github.com/mattnorthcutt/ModForgeFS)
 
-### DIY Project Planner — In Development
+### DIY Project Planner — v1.0.0
 
-A full-stack project management application designed to organize DIY projects, track progress, manage materials, and monitor project costs.
+An AI-assisted full-stack application for organizing DIY projects, tracking ordered steps, and comparing estimated and actual material costs. The v1.0.0 release is deployed on Render and Neon free tiers.
 
 - Service-layer architecture and dependency injection.
 - DTO-based request validation and response projection.
@@ -45,7 +45,7 @@ A full-stack project management application designed to organize DIY projects, t
 
 **Stack:** React, C#, ASP.NET Core, EF Core, PostgreSQL, Docker
 
-[View Repository](https://github.com/mattnorthcutt/diy-project-planner)
+[View Repository](https://github.com/mattnorthcutt/diy-project-planner) · [v1.0.0 Release](https://github.com/mattnorthcutt/diy-project-planner/releases/tag/v1.0.0)
 
 ### MealMate — Meal Planning Application
 
@@ -71,7 +71,7 @@ A team-based software development project completed within a six-person Agile te
 
 ## Currently Working On
 
-- Completing and deploying DIY Project Planner.
+- Building a developer portfolio and maintaining DIY Project Planner.
 - Strengthening backend architecture and automated testing.
 - Expanding cloud deployment and CI/CD knowledge.
 - Developing practical IT support and technical troubleshooting skills.
